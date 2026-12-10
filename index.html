@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Upload a trial balance. Get lead sheets you can review. Audit Automations helps CPA and audit firms group accounts and flag big movements — you stay in control.">
-  <title>Audit Automations | Upload a trial balance. Get lead sheets.</title>
+  <meta name="description" content="Audit Automations is audit workflow software for CPA and audit firms. Live modules: lead sheet generator, FS draft preparer, and journal entry completeness. Workpapers, sampling, and a PBC status dashboard are on the way.">
+  <title>Audit Automations | Automation for the audit workflow</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,560;8..60,650;8..60,700&display=swap" rel="stylesheet">
@@ -17,18 +17,18 @@
         <img src="logo.png" alt="Audit Automations" class="nav-logo">
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="#modules">Modules</a>
         <a href="#how">How it works</a>
-        <a href="#what">What you get</a>
-        <a href="#try" class="nav-cta">Send a trial balance</a>
+        <a href="#try" class="nav-cta">Request a walkthrough</a>
       </nav>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
         <span></span><span></span>
       </button>
     </div>
     <nav id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#modules">Modules</a>
       <a href="#how">How it works</a>
-      <a href="#what">What you get</a>
-      <a href="#try">Send a trial balance</a>
+      <a href="#try">Request a walkthrough</a>
     </nav>
   </header>
 
@@ -45,42 +45,106 @@
         </div>
         <p class="hero-eyebrow reveal reveal-delay-1">For CPA and audit firms</p>
         <h1 id="hero-heading" class="hero-title reveal reveal-delay-2">Audit Automations</h1>
-        <p class="hero-tagline reveal reveal-delay-3">Upload a trial balance. Get lead sheets you can review.</p>
+        <p class="hero-tagline reveal reveal-delay-3">Automation for the audit workflow.</p>
         <p class="hero-support reveal reveal-delay-4">
-          No fixed template. Uncertain accounts stay with you — we do not hide them.
-          Signs stay as you entered them. You confirm. Then you have a pack to review.
+          Lead sheets, financial statement drafts, and journal entry completeness are ready now.
+          Workpapers, sampling, and a PBC status dashboard are next.
+          Each module does a first pass. You still decide.
         </p>
         <div class="hero-actions reveal reveal-delay-5">
-          <a class="btn btn-primary btn-lg" href="mailto:auditautomations@gmail.com?subject=Trial%20balance%20test&amp;body=Hi%20Manish%2C%0A%0APlease%20run%20one%20trial%20balance%20for%20our%20firm.%20I%20will%20attach%20the%20file%20(client%20name%20can%20be%20hidden).%0A%0AFirm%20name%3A%20">Send a trial balance</a>
+          <a class="btn btn-primary btn-lg" href="mailto:auditautomations@gmail.com?subject=Audit%20workflow%20walkthrough&amp;body=Hi%20Manish%2C%0A%0AI%20would%20like%20a%20walkthrough%20of%20Audit%20Automations%20for%20our%20firm.%0A%0AFirm%20name%3A%20%0AInterested%20in%3A%20">Request a walkthrough</a>
+          <a class="btn btn-secondary btn-lg" href="#modules">See the modules</a>
         </div>
-        <p class="hero-note reveal reveal-delay-5">Free test. Hide the client name if you want. Reply takes a few minutes of your time.</p>
+        <p class="hero-note reveal reveal-delay-5">Start with one module, or see the workflow on a file from your firm. Hide the client name if you send one.</p>
+        <ul class="hero-audience reveal reveal-delay-5">
+          <li>Lead sheets</li>
+          <li>FS drafts</li>
+          <li>JE completeness</li>
+          <li>More on the way</li>
+        </ul>
       </div>
     </section>
 
-    <section id="how" class="section modules" aria-labelledby="how-heading">
+    <section id="modules" class="section modules" aria-labelledby="modules-heading">
+      <div class="container">
+        <div class="section-intro wide">
+          <p class="section-label">Modules</p>
+          <h2 id="modules-heading">The audit workflow, one module at a time</h2>
+          <p class="section-lead">
+            Three modules are ready to use. Each one takes a piece of work the team already repeats and returns something you can review.
+          </p>
+        </div>
+        <div class="card-grid modules-grid">
+          <article class="card module-card">
+            <span class="card-badge available">Available</span>
+            <h3>Lead sheet generator</h3>
+            <p class="card-desc">Groups the trial balance into lead sheets, with a mapped trial balance and flags for large movements, new accounts, and nil balances. Lines that are not certain stay listed for you to confirm.</p>
+          </article>
+          <article class="card module-card">
+            <span class="card-badge available">Available</span>
+            <h3>FS draft preparer</h3>
+            <p class="card-desc">Prepares a first draft of the financial statements, so review starts from a draft instead of a blank set of statements.</p>
+          </article>
+          <article class="card module-card">
+            <span class="card-badge available">Available</span>
+            <h3>JE completeness</h3>
+            <p class="card-desc">Checks journal entries for completeness and brings what is missing to the surface before the file goes to review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="next" class="section roadmap" aria-labelledby="next-heading">
+      <div class="container">
+        <div class="section-intro wide">
+          <p class="section-label">On the way</p>
+          <h2 id="next-heading">More of the file, same workflow</h2>
+          <p class="section-lead">
+            These modules are not live yet. They are the next parts of the audit file, not a separate product.
+          </p>
+        </div>
+        <div class="roadmap-columns">
+          <article class="card roadmap-card">
+            <h3><span class="status-dot status-planned" aria-hidden="true"></span> Audit workpapers</h3>
+            <p>Workpapers for the areas under audit, set up for the team to complete and review.</p>
+          </article>
+          <article class="card roadmap-card">
+            <h3><span class="status-dot status-planned" aria-hidden="true"></span> Sampling</h3>
+            <p>Sample selection inside the audit workflow, documented with the rest of the file.</p>
+          </article>
+          <article class="card roadmap-card">
+            <h3><span class="status-dot status-planned" aria-hidden="true"></span> Smart PBC status</h3>
+            <p>A dashboard of prepared-by-client items: what has come in, and what is still open.</p>
+          </article>
+        </div>
+        <p class="roadmap-note">Further modules will be added to the same workflow.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section" aria-labelledby="how-heading">
       <div class="container">
         <div class="section-intro">
           <p class="section-label">How it works</p>
           <h2 id="how-heading">Three steps</h2>
           <p class="section-lead">
-            You send one file. We group it. You check the lines that are not certain.
+            You send the file you already have. A module does the first pass. You confirm what is uncertain.
           </p>
         </div>
         <div class="card-grid steps-grid">
           <article class="card step-card">
             <span class="step-num">1</span>
-            <h3>Send a trial balance</h3>
-            <p>Excel, PDF, Word, or a similar export. No special template.</p>
+            <h3>Send the file</h3>
+            <p>A trial balance, or the schedules that module needs. Excel, PDF, Word, or a similar export. No fixed template.</p>
           </article>
           <article class="card step-card">
             <span class="step-num">2</span>
-            <h3>We group the accounts</h3>
-            <p>Lead sheets, mapped trial balance, and flags for big movements, new accounts, and nil balances.</p>
+            <h3>The module runs</h3>
+            <p>Lead sheets and a mapped trial balance, a financial statement draft, or a journal entry completeness check.</p>
           </article>
           <article class="card step-card">
             <span class="step-num">3</span>
             <h3>You confirm</h3>
-            <p>Anything unclear is shown for you to check. We do not dump it into a catch-all lead.</p>
+            <p>Anything unclear is shown for you to check. It is not dropped into a catch-all or decided for you.</p>
           </article>
         </div>
       </div>
@@ -89,24 +153,24 @@
     <section id="what" class="section why" aria-labelledby="what-heading">
       <div class="container">
         <div class="section-intro">
-          <p class="section-label">What you get</p>
-          <h2 id="what-heading">A pack your team can review</h2>
+          <p class="section-label">What stays the same</p>
+          <h2 id="what-heading">The auditor still decides</h2>
           <p class="section-lead">
-            Built for the grouping and flux work staff already do — not a replacement for your judgment.
+            Every module does a first pass. None of them replaces review.
           </p>
         </div>
         <div class="card-grid why-grid why-grid-three">
           <article class="card why-card">
-            <h3>Lead sheets</h3>
-            <p>Grouped accounts, mapped trial balance, and first-pass comments where the movement is large or the account is new.</p>
+            <h3>You stay in control</h3>
+            <p>Uncertain items are listed for you. On lead sheets, amounts stay as you entered them and are not flipped to match a guessed debit or credit.</p>
+          </article>
+          <article class="card why-card">
+            <h3>A pack your team can review</h3>
+            <p>The result is work product for the file: lead sheets, a statement draft, or a completeness check.</p>
           </article>
           <article class="card why-card">
             <h3>Memory for next year</h3>
-            <p>Mapping you confirm is remembered for that engagement, so next year’s file starts closer to done.</p>
-          </article>
-          <article class="card why-card">
-            <h3>You stay in control</h3>
-            <p>Uncertain lines are listed for you. Amounts are not flipped to match a guessed debit or credit side.</p>
+            <p>Mapping you confirm is remembered for that engagement, so the next file starts closer to done.</p>
           </article>
         </div>
       </div>
@@ -118,7 +182,7 @@
           <p class="section-label light">Why this exists</p>
           <h2 id="story-heading">Built from audit work, for audit teams</h2>
           <blockquote class="story-quote">
-            Staff should not rebuild the same grouping every year. Partners should not discover surprises only at review. The tool does the grouping. The auditor still decides.
+            Staff should not rebuild the same grouping, drafts, and completeness checks every year. Partners should not meet the file for the first time at review. The modules do the repeat work. The auditor still decides.
           </blockquote>
         </div>
       </div>
@@ -128,17 +192,17 @@
       <div class="container">
         <div class="demo-panel">
           <p class="section-label light">Try it</p>
-          <h2 id="try-heading">Send one trial balance</h2>
+          <h2 id="try-heading">See it on your workflow</h2>
           <p class="demo-copy">
-            Attach a file (you can hide the client name). I will send back the lead pack.
-            This first test is free. A 15-minute walkthrough is also fine if you would rather watch first.
+            Ask for a short walkthrough of the modules, or send one trial balance and get the lead pack back.
+            Hide the client name if you want. This first look is free.
           </p>
-          <a class="btn btn-primary btn-lg demo-btn" href="mailto:auditautomations@gmail.com?subject=Trial%20balance%20test&amp;body=Hi%20Manish%2C%0A%0APlease%20run%20one%20trial%20balance%20for%20our%20firm.%20I%20will%20attach%20the%20file%20(client%20name%20can%20be%20hidden).%0A%0AFirm%20name%3A%20">
-            Send a trial balance
+          <a class="btn btn-primary btn-lg demo-btn" href="mailto:auditautomations@gmail.com?subject=Audit%20workflow%20walkthrough&amp;body=Hi%20Manish%2C%0A%0AI%20would%20like%20a%20walkthrough%20of%20Audit%20Automations%20for%20our%20firm.%0A%0AFirm%20name%3A%20%0AInterested%20in%3A%20">
+            Request a walkthrough
           </a>
           <p class="demo-email-line">
             Email
-            <a href="mailto:auditautomations@gmail.com?subject=Trial%20balance%20test">auditautomations@gmail.com</a>
+            <a href="mailto:auditautomations@gmail.com?subject=Audit%20workflow%20walkthrough">auditautomations@gmail.com</a>
           </p>
         </div>
       </div>
@@ -149,9 +213,9 @@
     <div class="container footer-inner">
       <div class="footer-brand-block">
         <p class="footer-name">Audit Automations</p>
-        <p class="footer-tagline">Upload a trial balance. Get lead sheets you can review.</p>
+        <p class="footer-tagline">Automation for the audit workflow.</p>
       </div>
-      <a class="footer-email" href="mailto:auditautomations@gmail.com?subject=Trial%20balance%20test">auditautomations@gmail.com</a>
+      <a class="footer-email" href="mailto:auditautomations@gmail.com?subject=Audit%20workflow%20walkthrough">auditautomations@gmail.com</a>
     </div>
   </footer>
 

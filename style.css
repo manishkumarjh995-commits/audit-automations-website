@@ -311,6 +311,7 @@ ul {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.35rem 0;
+  margin: 1.35rem 0 0;
   color: rgba(255, 255, 255, 0.72);
   font-size: 0.88rem;
   font-weight: 500;
@@ -418,6 +419,10 @@ ul {
   max-width: 40rem;
 }
 
+.section-intro.wide {
+  max-width: 46rem;
+}
+
 .section-label {
   margin: 0 0 0.7rem;
   font-size: 0.78rem;
@@ -474,7 +479,7 @@ ul {
 }
 
 .modules-grid {
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .steps-grid {
@@ -529,6 +534,14 @@ ul {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
+}
+
+.card-badge.available {
+  color: var(--success);
+}
+
+.card-badge.planned {
+  color: var(--navy-600);
 }
 
 .module-card h3 {
@@ -690,10 +703,22 @@ ul {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  margin: 0 0 1.15rem;
-  font-size: 1.05rem;
+  margin: 0 0 0.7rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
   font-weight: 700;
   color: var(--navy-900);
+}
+
+.roadmap-card p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+}
+
+.roadmap-note {
+  margin: 1.6rem 0 0;
+  color: var(--ink-muted);
 }
 
 .status-dot {
@@ -832,7 +857,7 @@ ul {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .roadmap-columns {
+  .modules-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -852,7 +877,8 @@ ul {
 
   .modules-grid,
   .steps-grid,
-  .why-grid-three {
+  .why-grid-three,
+  .roadmap-columns {
     grid-template-columns: 1fr;
   }
 }
